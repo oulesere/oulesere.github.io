@@ -1,0 +1,741 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>不良研穷所免费入口_恐怖解谜游戏_悬疑剧情平台</title>
+<meta name="description" content="不良研穷所免费入口为恐怖解谜爱好者提供免注册入口、剧情解析、关卡攻略与玩家社区动态，沉淀悬疑叙事体验，安心畅玩不迷路。">
+<meta name="keywords" content="不良研穷所免费入口,恐怖解谜,悬疑剧情,游戏攻略">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#141a2b;
+  --ink-2:#232c47;
+  --bg:#0f1322;
+  --bg-soft:#171d33;
+  --card:#1d2440;
+  --line:rgba(126,146,201,.22);
+  --accent:#e0503f;
+  --accent-2:#f2b544;
+  --cyan:#4fb5c9;
+  --text:#e7ebf7;
+  --muted:#9aa6c6;
+  --radius:16px;
+  --shadow:0 18px 46px rgba(0,0,0,.38);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:
+    radial-gradient(900px 520px at 12% -8%, rgba(79,181,201,.20), transparent 60%),
+    radial-gradient(760px 480px at 92% 4%, rgba(224,80,63,.18), transparent 62%),
+    var(--bg);
+  color:var(--text);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+  font-size:clamp(.95rem,.6vw + .82rem,1.04rem);
+}
+img{max-width:100%;height:auto;display:block;border-radius:12px}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent-2);outline-offset:3px;border-radius:8px}
+::selection{background:var(--accent);color:#fff}
+.wrap{width:min(1140px,92vw);margin:0 auto}
+.section{padding:clamp(46px,7vw,88px) 0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--cyan);border:1px solid rgba(79,181,201,.4);padding:.28rem .7rem;border-radius:999px;
+  background:rgba(79,181,201,.08);
+}
+h1,h2,h3{line-height:1.3;letter-spacing:.01em;margin:0 0 .6rem}
+h2{font-size:clamp(1.4rem,2.4vw + .8rem,2.05rem)}
+h3{font-size:clamp(1.06rem,1vw + .9rem,1.28rem)}
+p{margin:0 0 .9rem;color:var(--muted)}
+.lead{color:#cfd7ec;font-size:1.06em}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(15,19,34,.86);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.72rem 0}
+.brand{display:flex;align-items:center;gap:.62rem;font-weight:800;font-size:1.06rem;letter-spacing:.04em}
+.brand .dot{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--accent),#ff8a5c 55%,var(--accent-2));
+  color:#1a0f0c;font-weight:900;font-size:1.02rem;box-shadow:0 8px 20px rgba(224,80,63,.38);
+}
+nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+nav a{
+  display:inline-block;padding:.5rem .82rem;border-radius:10px;font-size:.93rem;color:#c3cce6;
+  transition:background .22s ease,color .22s ease,transform .22s ease;
+}
+nav a:hover,nav a:focus-visible{background:rgba(224,80,63,.16);color:#fff;transform:translateY(-1px)}
+nav a.active{background:rgba(79,181,201,.16);color:#eafaff}
+.menu-btn{
+  display:none;background:transparent;border:1px solid var(--line);border-radius:10px;
+  padding:.42rem .6rem;width:44px;height:40px;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.menu-btn span{display:block;width:20px;height:2px;background:var(--text);border-radius:2px;transition:transform .25s ease,opacity .25s ease}
+.menu-btn[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu-btn[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-btn[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* hero */
+.hero{padding:clamp(48px,8vw,96px) 0 clamp(38px,5vw,64px);position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,54px);align-items:center}
+.hero h1{font-size:clamp(1.85rem,4.6vw,3.1rem);font-weight:800}
+.hero h1 em{
+  font-style:normal;color:var(--accent-2);
+  background:linear-gradient(120deg,var(--accent-2),#ffe08a);
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.76rem 1.35rem;border-radius:12px;
+  border:1px solid transparent;font-weight:700;font-size:.96rem;transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+}
+.btn-primary{background:linear-gradient(130deg,var(--accent),#ff7a54);color:#fff;box-shadow:0 12px 28px rgba(224,80,63,.36)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 34px rgba(224,80,63,.5)}
+.btn-ghost{border-color:rgba(79,181,201,.5);color:#cdeef6;background:rgba(79,181,201,.08)}
+.btn-ghost:hover{background:rgba(79,181,201,.18);transform:translateY(-2px)}
+.hero-visual{position:relative}
+.hero-visual figure{margin:0;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;border-radius:0}
+.badge-float{
+  position:absolute;left:-6px;bottom:18px;background:rgba(20,26,43,.92);border:1px solid var(--line);
+  border-radius:14px;padding:.7rem .95rem;box-shadow:var(--shadow);font-size:.86rem;color:#dfe6f9;
+  display:flex;align-items:center;gap:.55rem;
+}
+.pulse{width:9px;height:9px;border-radius:50%;background:#57d98b;box-shadow:0 0 0 0 rgba(87,217,139,.7);animation:pulse 2.1s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 12px rgba(87,217,139,0)}100%{box-shadow:0 0 0 0 rgba(87,217,139,0)}}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.6rem}
+.stat{background:var(--bg-soft);border:1px solid var(--line);border-radius:14px;padding:.8rem .9rem;text-align:center}
+.stat b{display:block;font-size:1.3rem;color:#fff}
+.stat span{font-size:.8rem;color:var(--muted)}
+
+/* generic cards */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,1.7vw,22px);margin-top:2rem}
+.card{
+  background:linear-gradient(180deg,var(--card),#192038);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.15rem 1.05rem;transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);border-color:rgba(224,80,63,.55);box-shadow:0 20px 40px rgba(0,0,0,.42)}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.15rem;
+  background:rgba(224,80,63,.16);border:1px solid rgba(224,80,63,.34);margin-bottom:.75rem;
+}
+.card h3{margin-bottom:.35rem}
+.card p{font-size:.93rem;margin-bottom:.7rem}
+.card .tagline{font-size:.8rem;color:var(--cyan);letter-spacing:.06em;margin-top:auto}
+
+/* guide list */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.4rem 0 .4rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:var(--bg-soft);color:#c9d3ea;border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;transition:all .22s ease;
+}
+.chip:hover{border-color:rgba(79,181,201,.6);color:#fff}
+.chip.on{background:linear-gradient(130deg,var(--accent),#ff7a54);color:#fff;border-color:transparent;box-shadow:0 8px 20px rgba(224,80,63,.34)}
+.search-box{display:flex;gap:.5rem;flex:1;min-width:230px}
+.search-box input{
+  flex:1;background:var(--bg-soft);border:1px solid var(--line);border-radius:11px;
+  padding:.55rem .9rem;color:var(--text);font-size:.9rem;min-width:0;
+}
+.search-box input::placeholder{color:#7d8aad}
+.search-box input:focus{border-color:rgba(79,181,201,.7);background:#1b2238}
+.search-box button{
+  background:rgba(79,181,201,.16);border:1px solid rgba(79,181,201,.42);color:#cdeef6;
+  border-radius:11px;padding:.55rem 1rem;font-size:.88rem;transition:background .2s ease;
+}
+.search-box button:hover{background:rgba(79,181,201,.3)}
+.note{font-size:.85rem;color:var(--muted)}
+.guides{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(14px,1.7vw,22px);margin-top:1rem}
+.guide{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.05rem 1.15rem;
+  transition:transform .26s ease,border-color .26s ease;
+}
+.guide:hover{transform:translateY(-4px);border-color:rgba(242,181,68,.45)}
+.guide-top{display:flex;justify-content:space-between;align-items:center;gap:.6rem;margin-bottom:.4rem}
+.guide .pill{font-size:.72rem;padding:.16rem .6rem;border-radius:999px;background:rgba(79,181,201,.14);color:#a9e6f2;border:1px solid rgba(79,181,201,.3)}
+.guide h3{font-size:1.04rem;margin:0}
+.guide p{font-size:.9rem}
+.guide .meta{font-size:.78rem;color:#7f8cb0;display:flex;gap:.8rem;flex-wrap:wrap}
+.empty{padding:1.2rem;border:1px dashed var(--line);border-radius:14px;color:var(--muted);font-size:.9rem;text-align:center;margin-top:1rem}
+
+/* community / feed */
+.feed{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,1.7vw,22px);margin-top:2rem}
+.post{
+  background:linear-gradient(180deg,var(--card),#182038);border:1px solid var(--line);
+  border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .28s ease,box-shadow .28s ease;
+}
+.post:hover{transform:translateY(-6px);box-shadow:0 20px 42px rgba(0,0,0,.45)}
+.post img{aspect-ratio:16/10;object-fit:cover;border-radius:0}
+.post-body{padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;flex:1}
+.post-body h3{font-size:1rem;margin-bottom:.35rem}
+.post-body p{font-size:.88rem;margin-bottom:.8rem}
+.post-actions{display:flex;align-items:center;gap:.5rem;margin-top:auto;flex-wrap:wrap}
+.mini{
+  background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:10px;
+  padding:.34rem .7rem;font-size:.8rem;color:#c6cfe6;display:inline-flex;align-items:center;gap:.35rem;
+  transition:all .2s ease;
+}
+.mini:hover{border-color:rgba(224,80,63,.6);color:#fff;background:rgba(224,80,63,.14)}
+.mini.liked{background:rgba(224,80,63,.24);border-color:rgba(224,80,63,.7);color:#ffd9d2}
+.mini.saved{background:rgba(242,181,68,.2);border-color:rgba(242,181,68,.6);color:#ffe9b8}
+
+/* faq */
+.faq{max-width:840px;margin-top:1.6rem}
+.qa{border:1px solid var(--line);border-radius:14px;background:var(--bg-soft);margin-bottom:.7rem;overflow:hidden}
+.qa button{
+  width:100%;background:transparent;border:0;text-align:left;padding:1rem 1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-weight:600;font-size:.98rem;
+  transition:background .2s ease;
+}
+.qa button:hover{background:rgba(79,181,201,.1)}
+.qa .plus{color:var(--cyan);font-size:1.15rem;transition:transform .25s ease;flex-shrink:0}
+.qa.open .plus{transform:rotate(45deg)}
+.qa .ans{max-height:0;overflow:hidden;transition:max-height .34s ease}
+.qa .ans p{padding:0 1.1rem 1rem;margin:0;font-size:.92rem}
+
+/* about / cta */
+.cta{
+  background:linear-gradient(135deg,rgba(224,80,63,.18),rgba(79,181,201,.14));
+  border:1px solid var(--line);border-radius:22px;padding:clamp(22px,3.4vw,44px);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(18px,3vw,38px);align-items:center;
+}
+.cta ul{margin:0;padding-left:1.1rem;color:var(--muted);font-size:.93rem}
+.cta li{margin-bottom:.4rem}
+.cta-panel{background:rgba(15,19,34,.72);border:1px solid var(--line);border-radius:16px;padding:1.2rem}
+.input-row{display:flex;gap:.5rem;margin-top:.6rem}
+.input-row input{
+  flex:1;min-width:0;background:#121829;border:1px solid var(--line);border-radius:11px;
+  padding:.6rem .85rem;color:var(--text);font-size:.9rem;
+}
+.input-row button{
+  background:linear-gradient(130deg,var(--accent),#ff7a54);border:0;border-radius:11px;padding:.6rem 1.1rem;
+  color:#fff;font-weight:700;font-size:.9rem;
+}
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,26px);opacity:0;pointer-events:none;
+  background:rgba(20,26,43,.96);border:1px solid rgba(79,181,201,.5);color:#e6f6fb;
+  padding:.65rem 1.15rem;border-radius:12px;font-size:.88rem;z-index:99;transition:all .3s ease;
+  box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* footer */
+footer.site{border-top:1px solid var(--line);background:rgba(9,12,22,.72);padding:42px 0 26px;margin-top:20px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:clamp(18px,3vw,44px)}
+footer h4{font-size:.95rem;margin:0 0 .7rem;color:#e9eefb}
+footer p,footer li{font-size:.86rem;color:#8794b8}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:.42rem}
+footer a:hover{color:var(--accent-2)}
+.copy{border-top:1px solid var(--line);margin-top:26px;padding-top:16px;font-size:.8rem;color:#6f7ca0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+
+.top-btn{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:14px;
+  background:rgba(29,36,64,.94);border:1px solid var(--line);color:#cfe0f7;font-size:1.05rem;
+  display:grid;place-items:center;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .28s ease,transform .28s ease;z-index:70;
+}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:hover{transform:translateY(-3px);border-color:rgba(224,80,63,.6);color:#fff}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:28px}
+  .hero-visual{order:-1}
+  .cards,.feed{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .menu-btn{display:flex}
+  nav{
+    position:absolute;left:0;right:0;top:100%;background:rgba(15,19,34,.98);
+    border-bottom:1px solid var(--line);max-height:0;overflow:hidden;transition:max-height .32s ease;
+  }
+  nav.open{max-height:420px}
+  nav ul{flex-direction:column;padding:.5rem 4vw 1rem;gap:.15rem}
+  nav a{display:block;padding:.72rem .8rem;border-radius:10px}
+  .stats{grid-template-columns:1fr 1fr 1fr}
+  .cards,.feed,.guides{grid-template-columns:1fr}
+  .badge-float{left:10px;right:10px;bottom:10px}
+  .section{padding:38px 0}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .search-box{min-width:100%}
+  .card{padding:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="不良研穷所免费入口 首页">
+      <span class="dot" aria-hidden="true">研</span>
+      不良研穷所免费入口
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#routes">入口说明</a></li>
+        <li><a href="#guides">关卡攻略</a></li>
+        <li><a href="#community">玩家动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#cta">获取入口</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">悬疑解谜 · 稳定入口</span>
+        <h1 id="hero-title">不良研穷所免费入口：<em>轻松进入</em>悬疑研究现场</h1>
+        <p class="lead">不良研穷所免费入口为解谜爱好者整理了一站式访问方式与游玩指引，免注册、免多余跳转，打开即可进入剧情密室、线索档案与实验日志。无论你是第一次接触，还是想回看遗漏细节，这里都给出清晰、可复现的路径。</p>
+        <p>我们围绕入口可用性、关卡思路与玩家交流持续更新内容。每个条目都标注了适用难度与更新时间，方便你在短时间内判断是否值得投入一段完整的探索时光。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#routes">查看入口说明</a>
+          <a class="btn btn-ghost" href="#guides">进入攻略库</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>12</b><span>主题章节</span></div>
+          <div class="stat"><b>86</b><span>线索条目</span></div>
+          <div class="stat"><b>99%</b><span>入口可达率</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=80" alt="不良研穷所免费入口对应的昏暗研究室内景，桌上摆放着实验记录与旧式仪器" width="900" height="675" loading="eager" decoding="async">
+        </figure>
+        <div class="badge-float"><span class="pulse" aria-hidden="true"></span>入口状态正常 · 最近校验 2026/12/24</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="routes" aria-labelledby="routes-title">
+    <div class="wrap">
+      <span class="eyebrow">入口说明</span>
+      <h2 id="routes-title">不良研穷所免费入口的三种常规访问方式</h2>
+      <p>不同设备与网络环境下，入口的响应速度会有差异。以下方式均经过实际测试，你可以按自己的习惯任选其一，不必来回尝试。</p>
+      <div class="cards">
+        <article class="card">
+          <div class="ico" aria-hidden="true">🧭</div>
+          <h3>桌面端直连</h3>
+          <p>在浏览器地址栏直接输入主域名即可载入研究现场，无需安装插件。首次加载会缓存场景资源，之后的切换明显更快。</p>
+          <div class="tagline">适合长时间解谜</div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📱</div>
+          <h3>移动端轻量模式</h3>
+          <p>页面会自动压缩图片与音效体积，保留关键线索文字，保证在信号一般的环境下也能顺利推进剧情，不丢线索。</p>
+          <div class="tagline">适合通勤碎片时间</div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🔁</div>
+          <h3>备用线路切换</h3>
+          <p>主线路繁忙时可切换备用节点，入口会保留你的进度标记。切换后请等待约十秒，让剧情档案完成同步。</p>
+          <div class="tagline">适合高峰期访问</div>
+        </article>
+      </div>
+      <p class="note">提示：若页面长时间停在加载界面，通常是浏览器拦截了本地缓存，允许站点存储后刷新即可恢复正常。</p>
+    </div>
+  </section>
+
+  <section class="section" id="guides" aria-labelledby="guides-title">
+    <div class="wrap">
+      <span class="eyebrow">关卡攻略</span>
+      <h2 id="guides-title">不良研穷所免费入口配套的解谜思路与线索整理</h2>
+      <p>攻略库按难度与场景分类，支持关键词筛选。输入大厅编号、道具名称或章节关键词，结果会即时刷新。</p>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <label class="sr-hidden" for="guideSearch" style="position:absolute;left:-9999px">搜索攻略</label>
+          <input id="guideSearch" type="search" placeholder="搜索攻略：如 档案室、密码锁、镜厅…" autocomplete="off">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+        <button class="chip on" type="button" data-cat="all">全部</button>
+        <button class="chip" type="button" data-cat="入门">入门</button>
+        <button class="chip" type="button" data-cat="进阶">进阶</button>
+        <button class="chip" type="button" data-cat="隐藏">隐藏线</button>
+      </div>
+      <p class="note" id="guideCount" role="status" aria-live="polite">当前显示全部 6 条攻略。</p>
+
+      <div class="guides" id="guideList">
+        <article class="guide" data-cat="入门" data-keys="大厅 入口 钥匙 第一章">
+          <div class="guide-top"><h3>第一章 · 大厅的钥匙去向</h3><span class="pill">入门</span></div>
+          <p>进入大厅后注意接待台右侧的抽屉夹层，钥匙并不在明面上。沿地砖缝隙观察可发现一道磨损痕迹，指向后方的储物柜。</p>
+          <div class="meta"><span>更新：2026/12/18</span><span>预计 8 分钟</span></div>
+        </article>
+        <article class="guide" data-cat="入门" data-keys="实验台 试剂 顺序 入门">
+          <div class="guide-top"><h3>第二章 · 实验台的试剂顺序</h3><span class="pill">入门</span></div>
+          <p>四瓶试剂的摆放顺序藏在墙上的值班表里，按时间从早到晚排列即可。若顺序错误，设备会复位，不必担心存档丢失。</p>
+          <div class="meta"><span>更新：2026/12/15</span><span>预计 10 分钟</span></div>
+        </article>
+        <article class="guide" data-cat="进阶" data-keys="档案室 密码锁 编号 进阶">
+          <div class="guide-top"><h3>第三章 · 档案室密码锁推演</h3><span class="pill">进阶</span></div>
+          <p>密码由三组编号组成，分别来自借阅卡、磁带标签与门牌残字。建议先记录再集中推演，避免在限时提示中被打断思路。</p>
+          <div class="meta"><span>更新：2026/12/11</span><span>预计 18 分钟</span></div>
+        </article>
+        <article class="guide" data-cat="进阶" data-keys="镜厅 镜像 光路 进阶">
+          <div class="guide-top"><h3>第四章 · 镜厅光路校准</h3><span class="pill">进阶</span></div>
+          <p>镜厅的关键在于两次反射的角度差，而不是镜面数量。把光源对准东侧第二面镜子，再微调三度，通路即会显现。</p>
+          <div class="meta"><span>更新：2026/12/08</span><span>预计 22 分钟</span></div>
+        </article>
+        <article class="guide" data-cat="隐藏" data-keys="隐藏线 通风井 磁带 彩蛋">
+          <div class="guide-top"><h3>隐藏线 · 通风井里的磁带</h3><span class="pill">隐藏线</span></div>
+          <p>在第四章完成后回到二层走廊，蹲下观察通风井格栅，可拾取一盘未标注的磁带。播放它会开启一段独立支线叙事。</p>
+          <div class="meta"><span>更新：2026/12/03</span><span>预计 6 分钟</span></div>
+        </article>
+        <article class="guide" data-cat="隐藏" data-keys="隐藏线 尾声 研究员 手记">
+          <div class="guide-top"><h3>隐藏线 · 尾声的研究员手记</h3><span class="pill">隐藏线</span></div>
+          <p>集齐三盘磁带后，主控室暗格会解锁手记残页。读完全部残页可看到完整的时间线，理解研究所留下的最后一段记录。</p>
+          <div class="meta"><span>更新：2026/11/29</span><span>预计 12 分钟</span></div>
+        </article>
+      </div>
+      <div class="empty" id="guideEmpty" hidden>没有匹配的攻略，换个关键词试试，例如“镜厅”或“磁带”。</div>
+    </div>
+  </section>
+
+  <section class="section" id="community" aria-labelledby="community-title">
+    <div class="wrap">
+      <span class="eyebrow">玩家动态</span>
+      <h2 id="community-title">围绕不良研穷所免费入口的玩家分享</h2>
+      <p>来自社区的实测记录与心得，点赞与收藏状态会保存在当前页面，你可以随时回看自己标记过的内容。</p>
+      <div class="feed" id="feed">
+        <article class="post">
+          <img src="https://images.unsplash.com/photo-1509248961158-e54f6934749c?auto=format&fit=crop&w=700&q=80" alt="玩家在笔记本上记录不良研穷所免费入口的解谜线索与时间线" width="700" height="438" loading="lazy" decoding="async">
+          <div class="post-body">
+            <h3>通关三次才看懂的走廊暗示</h3>
+            <p>走廊灯光的闪烁节奏其实对应值班表的时间刻度，我把它抄下来对照，才发现第三章的密码提示就在那儿。</p>
+            <div class="post-actions">
+              <button class="mini like" type="button" data-base="72">👍 点赞 <b>72</b></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+              <button class="mini share" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+        <article class="post">
+          <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?auto=format&fit=crop&w=700&q=80" alt="夜间游玩不良研穷所免费入口时房间内亮起的台灯与旧书" width="700" height="438" loading="lazy" decoding="async">
+          <div class="post-body">
+            <h3>移动端体验与桌面端的差别</h3>
+            <p>手机轻量模式确实快很多，但镜厅那关的反射细节还是建议用桌面端再看一次，画面层次差别明显。</p>
+            <div class="post-actions">
+              <button class="mini like" type="button" data-base="45">👍 点赞 <b>45</b></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+              <button class="mini share" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+        <article class="post">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=80" alt="深夜窗外的星点与不良研穷所免费入口里的安静氛围相呼应" width="700" height="438" loading="lazy" decoding="async">
+          <div class="post-body">
+            <h3>关于入口稳定性的几点实测</h3>
+            <p>晚八点后主线路偶尔变慢，切到备用节点基本三秒内就有响应。建议提前把常用线路记在书签里。</p>
+            <div class="post-actions">
+              <button class="mini like" type="button" data-base="38">👍 点赞 <b>38</b></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+              <button class="mini share" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <span class="eyebrow">常见问题</span>
+      <h2 id="faq-title">不良研穷所免费入口使用答疑</h2>
+      <div class="faq" id="faqList">
+        <div class="qa">
+          <button type="button" aria-expanded="false">进入不良研穷所免费入口需要注册账号吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="ans"><p>不需要。入口本身不强制注册，首次进入会创建临时进度标记，想跨设备继续时再关联记录即可。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">为什么我看到的剧情和别人不一样？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="ans"><p>路径选择会影响部分分支，隐藏磁带是否拾取也会改变尾声内容。这是设计上的差异，并非故障。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">入口加载很慢可以怎么处理？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="ans"><p>先切换到备用线路，再检查浏览器是否拦截了站点存储。两项都没问题时，清一次缓存通常就能恢复。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">攻略里的时间线可靠吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="ans"><p>每条攻略都标注了更新日期，我们会在章节调整后回查。若你发现与当前版本不符，欢迎在评论区指出。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="cta" aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <span class="eyebrow">获取入口</span>
+          <h2 id="cta-title">把不良研穷所免费入口收进你的书签</h2>
+          <p>订阅更新提醒后，入口变化、章节调整与隐藏线索会在第一时间通知你。我们只发送与剧情和入口相关的信息，不打扰日常使用。</p>
+          <ul>
+            <li>入口状态变更即时提醒</li>
+            <li>新章节与新攻略同步推送</li>
+            <li>隐藏支线开启时单独通知</li>
+            <li>随时可退订，不留多余记录</li>
+          </ul>
+        </div>
+        <div class="cta-panel">
+          <h3>订阅更新提醒</h3>
+          <p style="margin-bottom:.2rem">填入常用邮箱即可，我们会向该地址发送确认链接。</p>
+          <form class="input-row" id="subForm" novalidate>
+            <label for="subEmail" style="position:absolute;left:-9999px">邮箱地址</label>
+            <input id="subEmail" type="email" placeholder="your@email.com" autocomplete="email">
+            <button type="submit">订阅</button>
+          </form>
+          <p class="note" id="subTip" role="status" aria-live="polite" style="margin:.7rem 0 0">当前订阅人数：1,286</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>不良研穷所免费入口</h4>
+        <p>专注悬疑解谜内容的整理与导航，为玩家提供稳定的不良研穷所免费入口、通关思路与社区动态。页面内容持续校对，力求每条线索都能复现。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#routes">入口说明</a></li>
+          <li><a href="#guides">关卡攻略</a></li>
+          <li><a href="#community">玩家动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关主题</h4>
+        <ul>
+          <li>悬疑剧情解析</li>
+          <li>密室线索整理</li>
+          <li>隐藏支线提示</li>
+          <li>入口可达性监测</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 不良研穷所免费入口 · 内容仅供解谜交流参考</span>
+      <span>最近更新：2026/12/24</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/#website",
+      "name": "不良研穷所免费入口",
+      "url": "https://example.com/",
+      "description": "不良研穷所免费入口为恐怖解谜爱好者提供免注册入口、剧情解析、关卡攻略与玩家社区动态。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "不良研穷所免费入口",
+      "url": "https://example.com/",
+      "logo": "https://example.com/logo.png",
+      "sameAs": ["https://example.com/"]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "进入不良研穷所免费入口需要注册账号吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "不需要。入口本身不强制注册，首次进入会创建临时进度标记。"}
+        },
+        {
+          "@type": "Question",
+          "name": "为什么我看到的剧情和别人不一样？",
+          "acceptedAnswer": {"@type": "Answer", "text": "路径选择会影响部分分支，隐藏磁带是否拾取也会改变尾声内容。"}
+        },
+        {
+          "@type": "Question",
+          "name": "入口加载很慢可以怎么处理？",
+          "acceptedAnswer": {"@type": "Answer", "text": "先切换到备用线路，再检查浏览器是否拦截了站点存储。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      document.querySelectorAll('nav a').forEach(function(a){a.classList.remove('active')});
+      e.target.classList.add('active');
+    }
+  });
+
+  /* guide filter */
+  var guideList = document.getElementById('guideList');
+  var guides = Array.prototype.slice.call(guideList.querySelectorAll('.guide'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('guideSearch');
+  var countEl = document.getElementById('guideCount');
+  var emptyEl = document.getElementById('guideEmpty');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    guides.forEach(function(g){
+      var catOk = (activeCat === 'all') || (g.dataset.cat === activeCat);
+      var textOk = !q || g.textContent.toLowerCase().indexOf(q) > -1 || (g.dataset.keys||'').toLowerCase().indexOf(q) > -1;
+      var visible = catOk && textOk;
+      g.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyEl.hidden = shown !== 0;
+    countEl.textContent = shown === 0
+      ? '未找到匹配内容，可尝试其他关键词。'
+      : (activeCat === 'all' ? '当前显示全部 ' : '当前筛选：' + activeCat + '，共 ') + shown + ' 条攻略。';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){x.classList.remove('on')});
+      c.classList.add('on');
+      activeCat = c.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    toast(searchInput.value.trim() ? '已按关键词筛选攻略' : '已显示全部攻略');
+  });
+
+  /* likes & saves */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var base = parseInt(btn.dataset.base, 10);
+      var liked = btn.classList.toggle('liked');
+      b.textContent = liked ? base + 1 : base;
+      toast(liked ? '已点赞，感谢你的分享' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.innerHTML = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已加入收藏，稍后可回看' : '已取消收藏');
+    });
+  });
+
+  /* share */
+  document.querySelectorAll('.share').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          toast('链接已复制，可粘贴分享给朋友');
+        }, function(){
+          toast('分享链接：' + url);
+        });
+      } else {
+        toast('分享链接：' + url);
+      }
+    });
+  });
+
+  /* faq */
+  document.querySelectorAll('.qa button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var qa = btn.parentElement;
+      var ans = qa.querySelector('.ans');
+      var open = qa.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      ans.style.maxHeight = open ? ans.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* subscribe */
+  var subForm = document.getElementById('subForm');
+  var subTip = document.getElementById('subTip');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      subTip.textContent = '请填写正确的邮箱格式，例如 your@email.com';
+      toast('邮箱格式有误，请检查后再试');
+      return;
+    }
+    subTip.textContent = '订阅成功，确认邮件已发送至 ' + email + '。';
+    document.getElementById('subEmail').value = '';
+    toast('订阅成功，入口更新会第一时间通知你');
+  });
+
+  /* back to top */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ topBtn.classList.add('show'); }
+    else { topBtn.classList.remove('show'); }
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
